@@ -1,0 +1,39 @@
+{
+  "name": "api-automation-portofolio",
+  "version": "1.0.0",
+  "description": "API Automation Portfolio - Axios + Jest + Typescript + Open API + GitHub Actions",
+  "private": true,
+  "scripts": {
+    "test": "jest --verbose",
+    "test:smoke": "jest tests/smoke --verbose",
+    "test:functional": "jest tests/functional --verbose",
+    "test:integration": "jest tests/integration --verbose",
+    "test:negative": "jest tests/negative --verbose",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": [
+    "api-testing",
+    "jest",
+    "typescript",
+    "qa-automation",
+    "sdet"
+  ],
+  "author": "Jefry Kurniawan",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "@types/node": "^22.10.0",
+    "jest": "^29.7.0",
+    "jest-html-reporters": "^3.1.7",
+    "ts-jest": "^29.4.9",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  },
+  "dependencies": {
+    "@types/axios": "^0.9.36",
+    "axios": "^1.15.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

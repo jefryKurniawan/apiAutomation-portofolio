@@ -1,0 +1,9 @@
+node_modules/
+*.log
+
+report/
+
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
