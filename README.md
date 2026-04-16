@@ -142,9 +142,9 @@ Workflow otomatis jalan tiap `push` atau `pull request` ke `main`:
 
 1. Checkout code
 2. Setup Node 22 + cache npm
-3. `npm ci` → install dependencies
-4. `npm run type-check` → validasi TS
-5. `npm test` → run semua suite
+3. `npm ci` => install dependencies
+4. `npm run type-check` => validasi TS
+5. `npm test` => run semua suite
 
 ![CI Status](https://github.com/jefryKurniawan/apiAutomation-portofolio/actions/workflows/ci.yml/badge.svg)
 
